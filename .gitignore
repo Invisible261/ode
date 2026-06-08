@@ -1,0 +1,34 @@
+# Environment & config
+.env
+config/config.local.php
+
+# Storage & logs
+storage/
+logs/
+*.log
+
+# Uploaded files
+storage/uploads/
+storage/exports/
+storage/documents/
+
+# Composer (if used later)
+vendor/
+composer.lock
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/
+*.sublime-*
+
+# Session files
+sess_*
+
+# Backup files
+*.bak
+*.old
+*.sql
