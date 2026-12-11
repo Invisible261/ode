@@ -11,10 +11,10 @@ define('BASE_PATH',   dirname(__DIR__));
 
 // ── Database ─────────────────────────────────────────────────
 define('DB_HOST',     getenv('DB_HOST')     ?: 'localhost');
-define('DB_PORT',     getenv('DB_PORT')     ?: '3306');
-define('DB_NAME',     getenv('DB_NAME')     ?: 'africadi_ode');
-define('DB_USER',     getenv('DB_USER')     ?: 'africadi_ode');
-define('DB_PASS',     getenv('DB_PASS')     ?: 'YBFc5pRk4rFa2Hf6K5Ma');
+define('DB_PORT',     getenv('DB_PORT')     ?: '');
+define('DB_NAME',     getenv('DB_NAME')     ?: '');
+define('DB_USER',     getenv('DB_USER')     ?: '');
+define('DB_PASS',     getenv('DB_PASS')     ?: '');
 define('DB_CHARSET',  'utf8mb4');
 
 // ── AI API ───────────────────────────────────────────────────
