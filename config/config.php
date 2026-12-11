@@ -19,7 +19,7 @@ define('DB_CHARSET',  'utf8mb4');
 
 // ── AI API ───────────────────────────────────────────────────
 define('AI_API_KEY',  getenv('AI_API_KEY')  ?: '');
-define('AI_MODEL',    getenv('AI_MODEL')    ?: 'claude-sonnet-4-20250514');
+define('AI_MODEL',    getenv('AI_MODEL')    ?: '');
 define('AI_MAX_TOKENS', 1000);
 
 // ── Storage paths ─────────────────────────────────────────────
